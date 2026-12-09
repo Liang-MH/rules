@@ -1,4 +1,3 @@
-# 公开模板：已移除个人订阅、自建节点和私有 DNS。
 # 使用前把 proxy-providers.airport.url 换成你自己的订阅链接。
 
 proxy-providers:
