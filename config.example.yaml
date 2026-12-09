@@ -501,14 +501,6 @@ rule-providers:
     url: "https://raw.githubusercontent.com/Liang-MH/rules/main/Copilot.yaml"
     path: ./rules/Copilot.yaml
 
-  "gemini":
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: "https://raw.githubusercontent.com/Liang-MH/rules/main/Gemini.yaml"
-    path: ./rules/Gemini.yaml
-
   "google":
     type: http
     behavior: classical
@@ -742,7 +734,6 @@ rules:
   - RULE-SET,openai,🇺🇲 美区AI
   - RULE-SET,claude,🇺🇲 美区AI
   - RULE-SET,copilot,🇺🇲 美区AI
-  - RULE-SET,gemini,🇺🇲 美区AI
   - RULE-SET,cursor,🇺🇲 美区AI
   # Meta AI：与仓库 AiDomain.list 的 #meta.ai 段一致
   - DOMAIN-SUFFIX,meta.ai,🇺🇲 美区AI
