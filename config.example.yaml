@@ -735,7 +735,7 @@ rules:
   - RULE-SET,claude,🇺🇲 美区AI
   - RULE-SET,copilot,🇺🇲 美区AI
   - RULE-SET,cursor,🇺🇲 美区AI
-  # Meta AI：与仓库 AiDomain.list 的 #meta.ai 段一致
+  # Meta AI
   - DOMAIN-SUFFIX,meta.ai,🇺🇲 美区AI
   - DOMAIN-SUFFIX,metaaivm.com,🇺🇲 美区AI
   - DOMAIN-SUFFIX,muse.ai,🇺🇲 美区AI
