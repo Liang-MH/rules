@@ -2,6 +2,12 @@
 
 本仓库提供 Clash / Mihomo 规则集，具体出口由客户端的策略组选择决定。
 
+## Developer 下载分流（2026-12-11）
+
+[Developer.list](Developer.list) 覆盖 Hugging Face、PyPI、Conda、Zenodo、PDB、PyTorch、GitHub、Docker Hub、npm、CRAN 和 UniProt 的常用入口、下载域名及 CDN。[下载端点清单](Developer-downloads.md) 包含示例 URL、官方来源和 IPv4 / IPv6 DNS 记录。
+
+[示例配置](config.example.yaml) 把 Developer 放在 UKApps、通用代理和兜底规则之前。应用更新后的规则集后，PDBe 也随 Developer 当前选择的节点出站。
+
 ## Meta AI 分流调整（2026-10-23）
 
 在公开示例配置的 `rules` 中加入 Meta AI 分流。域名参考以下固定提交。

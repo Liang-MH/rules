@@ -1,43 +1,67 @@
-# 内容：Developer 开发者常用国外网站、镜像和论坛
-# 数量：43条
-#image
+# Developer 开发、包管理、镜像和科研数据
+# 下载入口、CDN 与 DNS 记录见 Developer-downloads.md。
+
+# 容器镜像
 DOMAIN-KEYWORD,registry
-DOMAIN-SUFFIX,apache.org
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
-DOMAIN-SUFFIX,elastic.co
-DOMAIN-SUFFIX,elastic.com
+DOMAIN-SUFFIX,r2.cloudflarestorage.com
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,gitlab.com
-DOMAIN-SUFFIX,gitlab.io
-DOMAIN-SUFFIX,jitpack.io
-DOMAIN-SUFFIX,maven.org
-DOMAIN-SUFFIX,medium.com
-DOMAIN-SUFFIX,mvnrepository.com
 DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,redhat.com
-DOMAIN-SUFFIX,sonatype.org
-DOMAIN-SUFFIX,sourcegraph.com
-DOMAIN-SUFFIX,spring.io
-DOMAIN-SUFFIX,spring.net
-DOMAIN-SUFFIX,stackoverflow.com
-DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,mcr.microsoft.com
-#huggingface
+
+# Hugging Face Hub、Xet、LFS 与 CDN
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
 DOMAIN-KEYWORD,huggingface
 
-
-DOMAIN-SUFFIX,r2.cloudflarestorage.com
-# PyPI 索引与包下载统一归入 Developer；来源与取舍见 README.md。
+# PyPI 索引、包文件与旧入口
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,pythonhosted.org
+DOMAIN,pypi.python.org
 
+# Conda 默认源、conda-forge、Bioconda 与 Anaconda 存储
+DOMAIN-SUFFIX,anaconda.com
+DOMAIN-SUFFIX,anaconda.org
+DOMAIN-SUFFIX,anaconda.cloud
+DOMAIN-SUFFIX,conda.io
+DOMAIN-SUFFIX,conda-forge.org
+DOMAIN,repo.continuum.io
+DOMAIN,binstar-cio-packages-prod.s3.amazonaws.com
+DOMAIN,binstar-cio-packages-prod.s3.us-east-1.amazonaws.com
 
+# PyTorch 索引、wheel 与 LibTorch
+DOMAIN-SUFFIX,pytorch.org
 
-# Github
+# npm 与 Yarn Classic 公共镜像
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN,registry.yarnpkg.com
+
+# CRAN 主站、归档与 Posit 镜像
+DOMAIN-SUFFIX,r-project.org
+DOMAIN,cran.rstudio.com
+
+# Zenodo
+DOMAIN-SUFFIX,zenodo.org
+
+# PDB 官方入口、镜像、API 与归档
+DOMAIN-SUFFIX,rcsb.org
+DOMAIN-SUFFIX,wwpdb.org
+DOMAIN-SUFFIX,pdbj.org
+DOMAIN-SUFFIX,pdbe.org
+DOMAIN,ebi.ac.uk
+DOMAIN,www.ebi.ac.uk
+DOMAIN,ftp.ebi.ac.uk
+DOMAIN,pdbsnapshots.s3.amazonaws.com
+DOMAIN,pdbsnapshots.s3.us-west-2.amazonaws.com
+
+# UniProt 官网、REST API 与完整数据集
+DOMAIN-SUFFIX,uniprot.org
+
+# GitHub 源码、发布附件与包注册表
 DOMAIN-SUFFIX,git.io
 DOMAIN-SUFFIX,gitbooks.io
 DOMAIN-SUFFIX,githack.com
@@ -46,8 +70,28 @@ DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN,mavenregistryv2prod.blob.core.windows.net
+DOMAIN,npmregistryv2prod.blob.core.windows.net
+DOMAIN,nugetregistryv2prod.blob.core.windows.net
+DOMAIN,rubygemsregistryv2prod.blob.core.windows.net
 DOMAIN-SUFFIX,rawgit.com
 DOMAIN-SUFFIX,rawgithub.com
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+
+# 其他开发工具与站点
+DOMAIN-SUFFIX,apache.org
+DOMAIN-SUFFIX,elastic.co
+DOMAIN-SUFFIX,elastic.com
+DOMAIN-SUFFIX,jitpack.io
+DOMAIN-SUFFIX,maven.org
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,mvnrepository.com
+DOMAIN-SUFFIX,sonatype.org
+DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,spring.io
+DOMAIN-SUFFIX,spring.net
+DOMAIN-SUFFIX,stackoverflow.com
 
 # LM studio
 DOMAIN-SUFFIX,lmstudio.ai
@@ -57,3 +101,10 @@ DOMAIN-SUFFIX,static.libnnc.org
 PROCESS-NAME,OrbStack
 PROCESS-NAME,OrbStack Helper
 
+# GitHub 自有核心网段。仅匹配已有的目的 IP。
+IP-CIDR,192.30.252.0/22,no-resolve
+IP-CIDR,185.199.108.0/22,no-resolve
+IP-CIDR,140.82.112.0/20,no-resolve
+IP-CIDR,143.55.64.0/20,no-resolve
+IP-CIDR6,2a0a:a440::/29,no-resolve
+IP-CIDR6,2606:50c0::/32,no-resolve
